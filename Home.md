@@ -1,3 +1,3 @@
-### [.vimrc](../.vimrc)
-### [.inputrc](../.inputrc)
+### [.vimrc](.vimrc)
+### [.inputrc](.inputrc)
 ### .gitconfig
